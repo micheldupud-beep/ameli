@@ -1,0 +1,130 @@
+
+
+  @font-face {
+    font-family: regular-font;
+    src: url('../fonts/Regular.woff2');
+  }
+
+  @font-face {
+    font-family: bold-font;
+    src: url('../fonts/Bold.woff2');
+  }
+
+  @font-face {
+    font-family: light-font;
+    src: url('../fonts/Light.woff2');
+  }
+
+
+  * {
+    font-family: regular-font;
+    font-weight: 400;
+  }
+  strong {
+    font-family: bold-font;
+  }
+  label {
+    font-family: bold-font;
+  }
+  input {
+    border-radius: 0!important;
+  }
+  .logo {
+    width: 272px;
+  }
+  .logo-foot {
+    width: 200px;
+  }
+  .aaa {
+    color: #009adf;
+    text-decoration: none;
+}
+.nota {
+  width:100%;
+  background:rgba(3, 129, 247, 0.308);
+  padding: 6px;
+  color: #0c419a;
+  border-left: 3px solid #0c419a;
+}
+  .container {
+    width: 570px;
+  }
+  .g-input {
+    flex-direction: row;
+  }
+  .input-g {
+    width: 35%;
+    margin-right: 20px;
+  }
+  .felxer {
+    flex-direction: row;
+  }
+  .foot-text p{
+    margin: 0;
+    padding: 0;
+    color: #fff;
+font-size: 12px;
+font-family: bold-font;
+  }
+  .foot-text img{
+    margin: 0 5px;
+  }
+  @media (max-width:771px) {
+    .container {
+      width: 100%;
+    }
+    .g-input {
+      flex-direction: column;
+    }
+    .g-input .input-g {
+      width: 100%;
+      margin-right: 0;
+    }
+    .logo {
+      width: 200px;
+    }
+    .logo-foot {
+      width: 108px;
+    }
+    .felxer {
+      flex-direction: column;
+    }
+    .foot-text p{
+      margin: 10px 0;
+
+    }
+    .foot-text img{
+      display: none;
+    }
+  }
+  .bg-body {
+    background-color: #e6e7e8!important;
+  }
+  .bg-footer {
+    background-color: #3b4654;
+  }
+  .header h1{
+    color: #0c419a;
+  }
+.header div{
+  border-bottom:2px solid #0c419a;
+  color: #0c419a;
+}
+button {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  font-family: bold-font;
+  padding: 10px;
+    width: 100%;
+    height: 55px;
+    background: #0c419a;
+    border: none;
+    border-radius: 50px;
+    font-size: 20px;
+    font-weight: 500;
+    color: #fff;
+    margin-top: 20px;
+    cursor: pointer;
+}
